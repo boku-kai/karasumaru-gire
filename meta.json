@@ -1,0 +1,105 @@
+{
+ "id": "w136",
+ "repo": "karasumaru-gire",
+ "repository": "https://github.com/boku-kai/karasumaru-gire",
+ "title": "烏丸切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://www.metmuseum.org/art/collection/search/670938",
+   "original": "https://images.metmuseum.org/CRDImages/as/original/DP-12232-291.jpg",
+   "license": "CC0 (The Met Open Access)",
+   "artist": "Fujiwara no Sadayori",
+   "credit": "The Metropolitan Museum of Art, Mary Griggs Burke Collection, Gift of the Mary and Jackson Burke Foundation, 2015",
+   "description": "Three poems from the “Later Collection of Japanese Poems” (Gosen wakashū), known as the “Karasumaru Fragment” (Karasumaru-gire) (Hanging scroll)",
+   "date": "early 12th century"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/092.jpg",
+     "thumb": "ndl/1017892/thumbs/092.jpg",
+     "frame": 92,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000092",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      704,
+      552,
+      1112,
+      1424
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1179359",
+   "title": "複製本 (1932 年)",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1179359",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1179359/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1179359/images/036.jpg",
+     "thumb": "ndl/1179359/thumbs/036.jpg",
+     "frame": 36,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000036",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      1092,
+      991,
+      2252,
+      3119
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/082.jpg",
+     "thumb": "ndl/1907743/thumbs/082.jpg",
+     "frame": 82,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000082",
+     "width": 2716,
+     "height": 3877,
+     "rect": [
+      478,
+      860,
+      1644,
+      1972
+     ]
+    }
+   ]
+  }
+ ]
+}
